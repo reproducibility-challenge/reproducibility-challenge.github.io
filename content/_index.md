@@ -33,7 +33,7 @@ results.
 {{% callout note %}}
 
 - :bell: The 16 accepted papers for MLRC 2026 are announced! See the [Accepted Papers](#accepted-papers) below, and join us at the poster session on **Thursday, December 10, 2026, at 5:00-8:00 PM** Sydney time.
-- :bell: [December 10th NeurIPS Reproducibility Track](#agenda) is now live, with invited talks by Bin Yu, Liming Zhu, Pin-Yu Chen, and Charlotte Deane (remote, tentative).
+- :bell: [December 10th NeurIPS Reproducibility Track](#agenda) is now live, with invited talks by Bin Yu, Liming Zhu, Pin-Yu Chen, and Charlotte Deane (remote).
 - :bell: Submissions for MLRC 2026 are now closed (the hard deadline was September 30, 2026). Thank you to everyone who submitted!
 - :bell: MLRC 2026 will be an official track at [NeurIPS 2026](https://neurips.cc/Conferences/2026/CallForReproducibility)! Check out our [Call for Papers](/call_for_papers) for more details.
 
@@ -109,7 +109,7 @@ The NeurIPS Reproducibility Track will take place on **Thursday, December 10, 20
 <a href="https://www.stats.ox.ac.uk/people/charlotte-deane"><img src="/uploads/speaker-charlotte-deane.jpg" alt="Charlotte Deane" style="width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid #e9ecef;"></a>
 <div style="font-weight:700;margin-top:12px;"><a href="https://www.stats.ox.ac.uk/people/charlotte-deane">Charlotte Deane</a></div>
 <div style="color:#6c757d;">University of Oxford</div>
-<div style="font-style:italic;font-size:0.9rem;margin-top:4px;">Tentative remote talk, title to be announced</div>
+<div style="font-style:italic;font-size:0.9rem;margin-top:4px;">Data and baselines for AI design</div>
 </div>
 </div>
 
@@ -127,7 +127,7 @@ The NeurIPS Reproducibility Track will take place on **Thursday, December 10, 20
 </tr>
 <tr style="background:#f8f9fa;color:#212529;">
 <td style="white-space:nowrap;font-weight:600;padding:10px 12px;border:1px solid #dee2e6;vertical-align:top;">9:10-9:45 AM</td>
-<td style="padding:10px 12px;border:1px solid #dee2e6;vertical-align:top;">Invited Talk (remote, Tentative): Charlotte Deane (University of Oxford) — title to be announced (30 min talk + 5 min Q&A)</td>
+<td style="padding:10px 12px;border:1px solid #dee2e6;vertical-align:top;">Invited Talk (remote): Charlotte Deane (University of Oxford) — <em>Data and baselines for AI design</em> (30 min talk + 5 min Q&A)</td>
 </tr>
 <tr>
 <td style="white-space:nowrap;font-weight:600;padding:10px 12px;border:1px solid #dee2e6;vertical-align:top;">9:45-10:05 AM</td>
