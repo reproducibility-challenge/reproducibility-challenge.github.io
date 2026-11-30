@@ -32,7 +32,7 @@ results.
 
 {{% callout note %}}
 
-- :bell: The 16 accepted papers for MLRC 2026 are announced! See the [Accepted Papers](#accepted-papers) below, and join us at the poster session on **Thursday, December 10, 2026, at 5:00-8:00 PM** Sydney time.
+- :bell: The 16 accepted papers for MLRC 2026 are announced! See the [Accepted Papers](#accepted-papers) below, and join us for a full day on **Thursday, December 10, 2026, 9:00 AM-8:00 PM** Sydney time: talks in Room C3.2 from 9:00 AM, followed by the poster session 5:00-8:00 PM in Hall 1-4.
 - :bell: [December 10th NeurIPS Reproducibility Track](#agenda) is now live, with invited talks by Bin Yu, Liming Zhu, Pin-Yu Chen, and Charlotte Deane (remote).
 - :bell: Submissions for MLRC 2026 are now closed (the hard deadline was September 30, 2026). Thank you to everyone who submitted!
 - :bell: MLRC 2026 will be an official track at [NeurIPS 2026](https://neurips.cc/Conferences/2026/CallForReproducibility)! Check out our [Call for Papers](/call_for_papers) for more details.
